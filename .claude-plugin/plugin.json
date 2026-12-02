@@ -1,0 +1,9 @@
+{
+  "name": "tiktok-hook-generator",
+  "version": "0.1.0",
+  "description": "Draft shootable TikTok openings with timing, first-frame action, overlay, speech, and a sound-off check. Use for short-form rewrites, product demos, or creator boards.",
+  "author": {
+    "name": "The Post Engine & Onliners Club"
+  },
+  "license": "Proprietary"
+}
