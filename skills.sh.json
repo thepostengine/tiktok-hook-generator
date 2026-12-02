@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Short-Form Video",
+      "description": "Generate up to 50 TikTok opening storyboards with first-second hooks, text overlays and practical filming instructions.",
+      "skills": [
+        "tiktok-hook-generator"
+      ]
+    }
+  ]
+}
