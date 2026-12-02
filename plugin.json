@@ -5,11 +5,11 @@
   "description": "Build an actionable short-form opening from the given footage, with a clear first frame, speech, on-screen context, and a credible payoff.",
   "author": {
     "name": "Le Moteur du Contenu",
-    "url": "https://github.com/Le-moteur-du-contenu/tiktok-hook-generator"
+    "url": "https://github.com/thepostengine/tiktok-hook-generator"
   },
   "license": "proprietary-free-to-use",
-  "homepage": "https://github.com/Le-moteur-du-contenu/tiktok-hook-generator",
-  "repository": "https://github.com/Le-moteur-du-contenu/tiktok-hook-generator",
+  "homepage": "https://github.com/thepostengine/tiktok-hook-generator",
+  "repository": "https://github.com/thepostengine/tiktok-hook-generator",
   "keywords": [
     "ai-skills",
     "content-creation",
